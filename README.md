@@ -12,19 +12,42 @@ This repo only holds the release downloads. Get the newest version from
    and press OK about 7 times until you see "You are now a developer."
 3. **Download Ortus TV.** Open Downloader and enter:
    ```
-   https://github.com/g8torchad/ortustv-releases/releases/latest/download/ortustv.apk
+   ortustv.com/get
    ```
-4. **Allow the install.** The first time, your TV will say it isn't allowed to install apps from
-   this source. Choose **Settings**, turn on **Downloader**, then press Back and choose **Install**.
+   (That's a short link to
+   `https://github.com/g8torchad/ortustv-releases/releases/latest/download/ortustv.apk`,
+   which also works.)
+4. **Allow Downloader to install apps (one time only).** The first time, your TV will say it
+   isn't allowed to install apps from this source and show a **Settings** button. Press it, then
+   turn on the switch next to **Downloader** so it says **Allowed**.
+   An install box for Ortus TV appears right away. **Cancel is highlighted by default, so press
+   Left to select Install**, then press OK.
 5. **If Play Protect warns you**, choose **Install anyway** (it may be under *More details*).
    Ortus TV isn't in the Play Store, so Google can't scan it. That's why it warns.
-6. **Open Ortus TV** and follow the setup steps. You'll need a free
-   [TMDB API key](https://www.themoviedb.org/settings/api) for movie and show info.
+6. **Open Ortus TV** and follow the setup steps.
+
+## TMDB token (needed for search and show info)
+
+Ortus TV uses [TMDB](https://www.themoviedb.org) for movie and show info. Each install uses
+its own free token:
+
+1. Make a free account at themoviedb.org, then go to
+   [Settings → API](https://www.themoviedb.org/settings/api) and request API access.
+2. Copy the **API Read Access Token**. It's the **long** one that starts with `eyJ`.
+   The short 32-character "API Key" on the same page won't work.
+3. **Easiest: paste it from your phone.** In Ortus TV, open Phone control and scan the QR code
+   with your phone, then paste the token into the TMDB key box on the phone page. The TV
+   checks the token with TMDB before saving it.
+   You can also type it on the TV under Settings → Data sources, but it's a long token.
 
 ## Install on Fire TV
 
-The steps are the same. Install Downloader from the Amazon Appstore, then turn on
-Settings → My Fire TV → Developer options → **Install unknown apps** → Downloader.
+The steps are the same, with two differences:
+
+- Install Downloader from the Amazon Appstore.
+- Developer options is hidden at first. Go to Settings → My Fire TV → About, select your
+  device name and press OK 7 times. Then go to Settings → My Fire TV → Developer options →
+  **Install unknown apps** and turn on **Downloader**.
 
 ## Updating
 
