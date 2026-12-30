@@ -14,9 +14,8 @@ This repo only holds the release downloads. Get the newest version from
    ```
    ortustv.com/get
    ```
-   (That's a short link to
-   `https://github.com/g8torchad/ortustv-releases/releases/latest/download/ortustv.apk`,
-   which also works.)
+   This one link works on every device. It gives your TV the right version automatically:
+   Fire TV devices get the Fire TV version, and everything else gets the Android TV / Google TV version.
 4. **Allow Downloader to install apps (one time only).** The first time, your TV will say it
    isn't allowed to install apps from this source and show a **Settings** button. Press it, then
    turn on the switch next to **Downloader** so it says **Allowed**.
@@ -42,7 +41,7 @@ its own free token:
 
 ## Install on Fire TV
 
-The steps are the same, with two differences:
+The steps are the same, including the same `ortustv.com/get` link, with two differences:
 
 - Install Downloader from the Amazon Appstore.
 - Developer options is hidden at first. Go to Settings → My Fire TV → About, select your
@@ -55,4 +54,13 @@ Repeat step 3. The new version installs over the old one and keeps your profiles
 
 ## Files
 
-`ortustv.apk` is the current release. Each release lists its SHA-256 checksum so you can check the download.
+Each release has two files. You don't need to choose, because `ortustv.com/get` picks for you:
+
+| File | For |
+|---|---|
+| `ortustv.apk` | Fire TV |
+| `ortustv-androidtv.apk` | Android TV / Google TV (NVIDIA Shield, onn, Chromecast with Google TV, TVs with Google TV built in) |
+
+If the short link ever gives you the wrong one, you can download either file directly from
+[**Releases**](https://github.com/g8torchad/ortustv-releases/releases/latest).
+Each release lists the SHA-256 checksum of both files so you can check the download.
