@@ -25,10 +25,12 @@ This repo only holds the release downloads. Get the newest version from
    Ortus TV isn't in the Play Store, so Google can't scan it. That's why it warns.
 6. **Open Ortus TV** and follow the setup steps.
 
-## TMDB token (needed for search and show info)
+## TMDB token (do this first)
 
-Ortus TV uses [TMDB](https://www.themoviedb.org) for movie and show info. Each install uses
-its own free token:
+Ortus TV uses [TMDB](https://www.themoviedb.org) for **all** search, posters and show info,
+using your own free token. Until you add one, Ortus TV can't look anything up — the app will
+seem almost empty. The setup wizard asks for this right after your profile name, and the
+easiest way is from your phone:
 
 1. Make a free account at themoviedb.org, then go to
    [Settings → API](https://www.themoviedb.org/settings/api) and request API access.
